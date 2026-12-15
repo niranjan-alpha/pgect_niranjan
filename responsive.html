@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Web Page</title>
+<style>body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    }
+    h1 {
+    }
+    text-align: center;
+    .container {
+    display: flex;
+    gap: 20px;
+    }
+    .card {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+    border: 1px solid #ccc;
+    }
+    @media (max-width: 600px) {
+    .container {
+    flex-direction: column;
+    }
+    .card {
+    padding: 25px;
+    }
+    }
+    </style>
+    </head>
+    <body>
+    <h1>Web Technologies</h1>
+    <div class="container">
+    <div class="card">
+    <h2>HTML</h2>
+    <p>Structure of web pages.</p>
+    </div>
+    <div class="card">
+    <h2>CSS</h2>
+    <p>Styling of web pages.</p>
+    </div>
+    <div class="card">
+    <h2>JavaScript</h2>
+    <p>Interactivity in web pages.</p>
+    </div>
+    </div>
+    </body>
+    </html>

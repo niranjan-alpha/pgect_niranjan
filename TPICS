@@ -1,0 +1,26 @@
+IMPORTANT TOPICS FOR MSE 
+FORMS 
+TABELS 
+LISTS 
+SEMENTAIC AND NON SEMENTAIC
+BOX MODEL(PADDING AND MARGING )
+SELECTORS 
+CSS PROPERTY 
+
+<nav>
+    <ul>
+        <li><a href="#forms">Forms</a></li>
+        <li><a href="#tables">Tables</a></li>
+        <li><a href="#lists">Lists</a></li>
+        <li><a href="#semantic">Semantic and Non-Semantic</a></li>
+        <li><a href="#box-model">Box Model</a></li>
+        <li><a href="#selectors">Selectors</a></li>
+        <li><a href="#css-property">CSS Property</a></li>
+    </ul>
+</nav>
+
+univeral selecotor selected for whole website 
+button:hover 
+different nav bars
+anchor tag is used to link different pages 
+fu
