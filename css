@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>login page</title>
+    </head>
+    <style>
+        form{
+            border:1px solid black;
+            width:400px
+        }
+        </style>
+        </head>
+        <form>
+
+      <h1 style="text-align:center"; color="red"; background-colour="yellow"> login </h1>
+   
+    <label style="text-align: center;">USERNAME:</label>
+    <input type="text"> <br> <br>
+    <label>PASSWORD:</label>
+    <input type="password"><br><br>  
+            border:1px solid black;
+    <button>login</button>

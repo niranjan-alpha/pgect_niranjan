@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chess Board with Pawns</title>
+
+    <style>
+        .chess {
+            display: grid;
+            grid-template-columns: repeat(8, 60px);
+            width: 480px;
+            border: 2px solid black;
+            margin-left: 50px;
+        }
+        
+        .chess div {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+        }
+        body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(119, 108, 37);
+}
+
+h1 {
+    text-align: center;
+}
+
+        .black {
+            background-color: black;
+            color: white;
+        }
+
+        .white {
+            background-color: white;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Chess Board</h1>
+
+    <div class="chess">
+
+        <!-- First Row -->
+        <div class="black">♜</div>
+        <div class="white">♞</div>
+        <div class="black">♝</div>
+        <div class="white">♛</div>
+        <div class="black">♚</div>
+        <div class="white">♝</div>
+        <div class="black">♞</div>
+        <div class="white">♜</div>
+
+        <!-- Black Pawns -->
+        <div class="white">♟</div>
+        <div class="black">♟</div>
+        <div class="white">♟</div>
+        <div class="black">♟</div>
+        <div class="white">♟</div>
+        <div class="black">♟</div>
+        <div class="white">♟</div>
+        <div class="black">♟</div>
+
+        <!-- Empty Rows -->
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+
+        <!-- White Pawns -->
+        <div class="black">♙</div>
+        <div class="white">♙</div>
+        <div class="black">♙</div>
+        <div class="white">♙</div>
+        <div class="black">♙</div>
+        <div class="white">♙</div>
+        <div class="black">♙</div>
+        <div class="white">♙</div>
+
+        <!-- Last Row -->
+        <div class="white">♖</div>
+        <div class="black">♘</div>
+        <div class="white">♗</div>
+        <div class="black">♕</div>
+        <div class="white">♔</div>
+        <div class="black">♗</div>
+        <div class="white">♘</div>
+        <div class="black">♖</div>
+
+    </div>
+
+</body>
+</html>
